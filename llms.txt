@@ -29,6 +29,8 @@ Tatlı & Pasta, Frozen, Soğuk Kahveler, Milkshake, Matcha, Limonatalar, Alkols�
 - [Kahve: kendi kavurduğumuz Kolombiya çekirdeği, V60, Türk kahvesi](https://fuenoshop.com/kahve/)
 - [Matcha: menü, fiyatlar ve isteğe göre her çeşit matcha](https://fuenoshop.com/matcha/)
 - [Tatlılar: San Sebastian cheesecake, American brownie, Magnolia cup, kruvasan, waffle; fiyatlarıyla](https://fuenoshop.com/tatlilar/)
+- [Kahve menüsü ve fiyatları: Türk kahvesi, V60, filtre, espresso, latte, soğuk kahveler](https://fuenoshop.com/menu/kahveler/)
+- [Soğuk içecekler: milkshake, frozen, limonata, alkolsüz kokteyl, detox](https://fuenoshop.com/menu/soguk-icecekler/)
 
 ## Makine tarafından okunabilir sürümler
 - [Tüm site içeriği tek dosyada (llms-full.txt)](https://fuenoshop.com/llms-full.txt)

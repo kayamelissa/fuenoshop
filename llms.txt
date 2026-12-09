@@ -1,11 +1,11 @@
 # Fueno Coffee & Roastery
 
-> İstanbul Bağcılar'da, Güneşli Park AVM'nin karşısında, kahvesini kendi kavuran bir kafe. Her gün 08.00–01.00 açık. Google'da 4,7 puan (60+ yorum, Kasım 2026).
+> İstanbul Bağcılar'da, Güneşli Park AVM'nin karşısında, kahvesini kendi kavuran bir kafe. Her gün 08.00–01.00 açık. Google'da 4,7 puan (79 yorum, Aralık 2026).
 
 ## Temel bilgiler
 - Adres: 15 Temmuz Mah., Fevzi Çakmak Cd., Sun Flamingo A Blok No:15A, 34212 Bağcılar / İstanbul (Güneşli Park AVM karşısı)
 - Konum: 41.0327293, 28.8230029 — https://maps.google.com/?cid=3563461678465468717
-- Çalışma saatleri: Her gün 08.00–01.00
+- Çalışma saatleri: Her gün 08.00–01.00 (31 Aralık 2026: 08.00–03.00)
 - Telefon / WhatsApp: +90 537 026 28 62
 - Instagram: https://www.instagram.com/fuenoshop/
 - Fiyat: ürünler yaklaşık 110–360 TL, kişi başı 200–400 TL
@@ -28,6 +28,7 @@ Tatlı & Pasta, Frozen, Soğuk Kahveler, Milkshake, Matcha, Limonatalar, Alkols�
 - [Kutlamalar: doğum günü ve baby shower](https://fuenoshop.com/kutlamalar/)
 - [Kahve: kendi kavurduğumuz Kolombiya çekirdeği, V60, Türk kahvesi](https://fuenoshop.com/kahve/)
 - [Matcha: menü, fiyatlar ve isteğe göre her çeşit matcha](https://fuenoshop.com/matcha/)
+- [Tatlılar: San Sebastian cheesecake, American brownie, Magnolia cup, kruvasan, waffle; fiyatlarıyla](https://fuenoshop.com/tatlilar/)
 
 ## Makine tarafından okunabilir sürümler
 - [Tüm site içeriği tek dosyada (llms-full.txt)](https://fuenoshop.com/llms-full.txt)

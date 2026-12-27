@@ -39,4 +39,11 @@ Tatlı & Pasta, Frozen, Soğuk Kahveler, Milkshake, Matcha, Limonatalar, Alkols�
 - [Tüm site içeriği tek dosyada (llms-full.txt)](https://fuenoshop.com/llms-full.txt)
 - [Ana sayfa, Markdown](https://fuenoshop.com/index.md)
 
-Son güncelleme: 25 Aralık 2026
+## Kahve rehberi
+- [V60 ile kahve nasıl demlenir?](https://fuenoshop.com/rehber/v60-kahve-demleme/): V60 demleme rehberi: 15 g kahveye 250 ml su, 92–96 °C, 2,5–3,5 dakika. Adım adım tarif, öğütme ayarı ve tadı düzeltme ipuçları.
+- [Cold brew nedir, evde nasıl yapılır?](https://fuenoshop.com/rehber/cold-brew-nedir/): Cold brew, kahvenin soğuk suda 12–24 saat demlenmesiyle yapılır. Oranlar, öğütme, buzdolabında saklama ve iced coffee farkı.
+- [Nitelikli kahve nedir, 3. dalga kahve ne demek?](https://fuenoshop.com/rehber/nitelikli-kahve-nedir/): Nitelikli (specialty) kahve, 100 puanlık tadım ölçeğinde 80 ve üzeri puan alan kahvedir. 3. dalga kahve, köken ve kavurma kavramları.
+- [Decaf ne demek, kafeinsiz kahve nasıl yapılır?](https://fuenoshop.com/rehber/decaf-ne-demek/): Decaf, kafeini büyük ölçüde alınmış kahvedir. Kafeinin nasıl çıkarıldığını, bir fincanda ne kadar kaldığını ve tadının farkını anlattık.
+- [Toffee nut latte nedir?](https://fuenoshop.com/rehber/toffee-nut-latte-nedir/): Toffee nut latte, espresso ve sıcak sütün karamelli toffee ve kavrulmuş fındık aromasıyla buluştuğu bir kış lattesidir. Tadı, tarifi ve Fueno'daki hali.
+
+Son güncelleme: 27 Aralık 2026
